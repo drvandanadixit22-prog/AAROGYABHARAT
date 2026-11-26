@@ -1,0 +1,10 @@
+{
+  "name": "Aarogya Bharat",
+  "description": "Comprehensive Indian healthcare platform prototype featuring doctor consultations, barcode medicine expiry verification, safety-first AI assistant, delivery tracking with home remedies, and dedicated age portals.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
